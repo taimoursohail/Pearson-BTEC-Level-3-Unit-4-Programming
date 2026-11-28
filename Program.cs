@@ -79,6 +79,8 @@ public static class Program
 
         */
 
+        /*
+
         // Append or String Concatination / Interpolation / String Methods (Assisgment task 01):
 
         Console.WriteLine("Concetination/Append Lecture 👇");
@@ -142,6 +144,46 @@ public static class Program
         Console.WriteLine("_______________________________");
         Console.WriteLine($"I have {YearsOfExperiance} years of experiance in {Skill} field");
         Console.WriteLine();
+
+        */
+
+        // Understand the Array Concept:
+
+        // datatype [] VariabaleName = new datatype[number of values] {element1, element2, element3, ...}; --- > (Basic Syntax)
+
+        // Method 1
+        // Declare an arrays;
+        int[] numbers = new int[3] { 1, 2, 3 };
+        string[] cars = new string[3] { "Ford", "Nissan", "Daihatsu" };
+
+
+        Console.WriteLine($"Method 1 Numbers are {numbers[0]}, {numbers[1]}, {numbers[2]}");
+        Console.WriteLine($"Method 1 String hold {cars[0]}, {cars[1]}, {cars[2]} elements");
+
+
+        Console.WriteLine();
+        // Method 2
+        // Declare an arrays;
+        int[] Numbers;
+        string[] Cars;
+
+        // Allocate memory for arrays;
+        Numbers = new int[5];
+        Cars = new string[5];
+
+        // Assigning their Values in arrays;
+        Numbers = [100, 200, 300, 400, 500];
+        Cars = ["Volvo", "BMW", "Toyota", "Subaru", "Kia"];
+
+        Console.WriteLine($"Method 2 Numbers are {Numbers[0]}, {Numbers[1]}, {Numbers[2]}, {Numbers[3]}, and {Numbers[4]}");
+        Console.WriteLine($"Method 2 String hold {Cars[0]}, {Cars[1]}, {Cars[2]}, {Cars[3]}, and {Cars[4]} elements");
+
+        Console.WriteLine();
+
+        // Arrays can be without memory allocation:
+        string[] names = { "Taimour", "Maaz", "Taha" };
+        Console.WriteLine($"Name Array hold {names[0]}, {names[1]}, and {names[2]} elements");
+
 
         Console.ReadLine();
     }
