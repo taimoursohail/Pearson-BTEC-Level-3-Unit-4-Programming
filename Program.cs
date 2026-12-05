@@ -202,10 +202,8 @@ public static class Program
         */
 
         // For Loop
-        
-        string[] ColorName = new string[5] { "Red", "Green", "Blue", "Black", "White" };
-        int FirstColor = ColorName.IndexOf("Red");
 
+        string[] ColorName = new string[5] { "Red", "Green", "Blue", "Black", "White" };
 
         Console.WriteLine("---- String Data type Task ----");
 
@@ -220,11 +218,11 @@ public static class Program
         Console.WriteLine("---- Numbers Data type Task ----");
 
         int[] counts = new int[1001];
-        
+
         for (int a = 0; a <= 1000; a++)
         {
             counts[a] = a; // for array new value assigment, "var[indexnumber] = newvalue"
-            
+
             //Console.WriteLine(counts[a]);
         }
 
@@ -261,7 +259,7 @@ public static class Program
 
         for (int NewTask4 = 35; NewTask4 >= 10; NewTask4 = NewTask4 - 5)
         {
-            if ( NewTask4 == 30 || NewTask4 == 25)
+            if (NewTask4 == 30 || NewTask4 == 25)
             {
                 continue;
             }
