@@ -149,13 +149,12 @@ public static class Program
 
         // Understand the Array Concept:
 
-        // datatype [] VariabaleName = new datatype[number of values] {element1, element2, element3, ...}; --- > (Basic Syntax)
+        // datatype [] VariabaleName = new datatype[memory alloacion] {element1, element2, element3, ...}; --- > (Basic Syntax)
 
         // Method 1
         // Declare an arrays;
         int[] numbers = new int[3] { 1, 2, 3 };
         string[] cars = new string[3] { "Ford", "Nissan", "Daihatsu" };
-
 
         Console.WriteLine($"Method 1 Numbers are {numbers[0]}, {numbers[1]}, {numbers[2]}");
         Console.WriteLine($"Method 1 String hold {cars[0]}, {cars[1]}, {cars[2]} elements");
