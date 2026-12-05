@@ -147,9 +147,11 @@ public static class Program
 
         */
 
+        /*
+
         // Understand the Array Concept:
 
-        // datatype [] VariabaleName = new datatype[memory alloacion] {element1, element2, element3, ...}; --- > (Basic Syntax)
+        // datatype [] VariabaleName = new datatype[number of values] {element1, element2, element3, ...}; --- > (Basic Syntax)
 
         // Method 1
         // Declare an arrays;
@@ -182,7 +184,108 @@ public static class Program
         // Arrays can be without memory allocation:
         string[] names = { "Taimour", "Maaz", "Taha" };
         Console.WriteLine($"Name Array hold {names[0]}, {names[1]}, and {names[2]} elements");
+        
+        Console.WriteLine();
+        */
 
+        /* Understand the Loop Concept:
+          
+            Tasks. 
+                Loop
+                1) 100 to 10
+                2) 10 20 30 to 1000
+                3) 2,4,8,16,32,64
+                4) 35,20,15,10
+                5) print ur name 10 times => String Data type Task
+                6) print 0,100,200,300    
+
+        */
+
+        // For Loop
+        
+        string[] ColorName = new string[5] { "Red", "Green", "Blue", "Black", "White" };
+        int FirstColor = ColorName.IndexOf("Red");
+
+
+        Console.WriteLine("---- String Data type Task ----");
+
+        for (int i = 0; i < ColorName.Length; i++)
+        {
+            Console.WriteLine(ColorName[i]);
+        }
+
+        Console.WriteLine();
+
+
+        Console.WriteLine("---- Numbers Data type Task ----");
+
+        int[] counts = new int[1001];
+        
+        for (int a = 0; a <= 1000; a++)
+        {
+            counts[a] = a; // for array new value assigment, "var[indexnumber] = newvalue"
+            
+            //Console.WriteLine(counts[a]);
+        }
+
+        // 1
+
+        Console.WriteLine("NEW TASK 01");
+
+        for (int NewTask1 = 100; NewTask1 >= 0; NewTask1--)
+        {
+            Console.WriteLine(counts[NewTask1]);
+        }
+
+
+        // 2
+
+        Console.WriteLine("NEW TASK 02");
+
+        for (int NewTask2 = counts[10]; NewTask2 <= 1000; NewTask2 = NewTask2 + 10)
+        {
+            Console.WriteLine(counts[NewTask2]);
+        }
+
+
+        // 3
+        Console.WriteLine("NEW TASK 03");
+
+        for (int NewTask3 = 2; NewTask3 <= 64; NewTask3 = NewTask3 + 2)
+        {
+            Console.WriteLine(counts[NewTask3]);
+        }
+
+        // 4
+        Console.WriteLine("NEW TASK 04");
+
+        for (int NewTask4 = 35; NewTask4 >= 10; NewTask4 = NewTask4 - 5)
+        {
+            if ( NewTask4 == 30 || NewTask4 == 25)
+            {
+                continue;
+            }
+            Console.WriteLine(counts[NewTask4]);
+        }
+
+        // 5
+        Console.WriteLine("NEW TASK 05");
+
+        string MyName = "Taimour Bin Sohail";
+
+        for (int NewTask5 = 0; NewTask5 <= 10; NewTask5++)
+        {
+            Console.WriteLine(MyName);
+        }
+
+        // 6
+        Console.WriteLine("NEW TASK 06");
+
+        for (int NewTask6 = 0; NewTask6 <= 300; NewTask6 = NewTask6 + 100)
+        {
+            Console.WriteLine(counts[NewTask6]);
+
+        }
 
         Console.ReadLine();
     }
